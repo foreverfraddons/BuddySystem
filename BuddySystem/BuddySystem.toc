@@ -2,15 +2,17 @@
 ## Title: |cffe0a87fBuddy System|r
 ## Notes: Friends, Battle.net friends, guild and people you met lately in one window, each person once, with who is on and where.
 ## Author: Fatedfr
-## Version: 0.1.0
+## Version: 0.2.0
 ## SavedVariables: BuddySystemDB
 ## IconTexture: Interface\AddOns\BuddySystem\Media\icon
 ## OptionalDeps: CommandCenter
 ## X-License: All rights reserved
+## Group: TheCollective
 
 Kit\Core.lua
 Kit\Widgets.lua
 Kit\Arrange.lua
+Kit\Editor.lua
 Kit\Window.lua
 People.lua
 Main.lua
