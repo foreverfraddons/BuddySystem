@@ -1,0 +1,9 @@
+package-as: BuddySystem
+
+move-folders:
+  BuddySystem/BuddySystem: BuddySystem
+
+ignore:
+  - README.md
+  - LICENSE
+  - .github
